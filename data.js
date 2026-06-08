@@ -5,81 +5,156 @@ const TEAMS = [
     "group": "D",
     "rating": 88,
     "players": [
-      [
-        "Jordan Pickford",
-        "GK",
-        83
-      ],
-      [
-        "Aaron Ramsdale",
-        "GK",
-        80
-      ],
-      [
-        "Kyle Walker",
-        "DEF",
-        84
-      ],
-      [
-        "John Stones",
-        "DEF",
-        85
-      ],
-      [
-        "Marc Guehi",
-        "DEF",
-        82
-      ],
-      [
-        "Luke Shaw",
-        "DEF",
-        82
-      ],
-      [
-        "Trent Alexander-Arnold",
-        "DEF",
-        85
-      ],
-      [
-        "Declan Rice",
-        "MID",
-        87
-      ],
-      [
-        "Jude Bellingham",
-        "MID",
-        92
-      ],
-      [
-        "Phil Foden",
-        "MID",
-        89
-      ],
-      [
-        "Bukayo Saka",
-        "FWD",
-        88
-      ],
-      [
-        "Harry Kane",
-        "FWD",
-        90
-      ],
-      [
-        "Cole Palmer",
-        "FWD",
-        86
-      ],
-      [
-        "Anthony Gordon",
-        "FWD",
-        82
-      ],
-      [
-        "Ollie Watkins",
-        "FWD",
-        84
-      ]
+      {
+        "name": "Jordan Pickford",
+        "pos": "GK",
+        "atk": 20,
+        "def": 84,
+        "pas": 70,
+        "ldr": 78,
+        "sta": 86,
+        "morale": 75
+      },
+      {
+        "name": "Aaron Ramsdale",
+        "pos": "GK",
+        "atk": 18,
+        "def": 80,
+        "pas": 72,
+        "ldr": 70,
+        "sta": 82,
+        "morale": 70
+      },
+      {
+        "name": "Kyle Walker",
+        "pos": "DEF",
+        "atk": 55,
+        "def": 86,
+        "pas": 78,
+        "ldr": 82,
+        "sta": 88,
+        "morale": 74
+      },
+      {
+        "name": "John Stones",
+        "pos": "DEF",
+        "atk": 48,
+        "def": 87,
+        "pas": 84,
+        "ldr": 82,
+        "sta": 82,
+        "morale": 74
+      },
+      {
+        "name": "Marc Guehi",
+        "pos": "DEF",
+        "atk": 35,
+        "def": 82,
+        "pas": 76,
+        "ldr": 72,
+        "sta": 83,
+        "morale": 73
+      },
+      {
+        "name": "Luke Shaw",
+        "pos": "DEF",
+        "atk": 65,
+        "def": 81,
+        "pas": 80,
+        "ldr": 70,
+        "sta": 78,
+        "morale": 72
+      },
+      {
+        "name": "Trent Alexander-Arnold",
+        "pos": "DEF",
+        "atk": 74,
+        "def": 78,
+        "pas": 90,
+        "ldr": 76,
+        "sta": 80,
+        "morale": 75
+      },
+      {
+        "name": "Declan Rice",
+        "pos": "MID",
+        "atk": 68,
+        "def": 89,
+        "pas": 84,
+        "ldr": 88,
+        "sta": 90,
+        "morale": 78
+      },
+      {
+        "name": "Jude Bellingham",
+        "pos": "MID",
+        "atk": 88,
+        "def": 80,
+        "pas": 88,
+        "ldr": 90,
+        "sta": 88,
+        "morale": 82
+      },
+      {
+        "name": "Phil Foden",
+        "pos": "MID",
+        "atk": 87,
+        "def": 55,
+        "pas": 89,
+        "ldr": 72,
+        "sta": 84,
+        "morale": 78
+      },
+      {
+        "name": "Bukayo Saka",
+        "pos": "FWD",
+        "atk": 88,
+        "def": 62,
+        "pas": 84,
+        "ldr": 76,
+        "sta": 86,
+        "morale": 80
+      },
+      {
+        "name": "Harry Kane",
+        "pos": "FWD",
+        "atk": 92,
+        "def": 48,
+        "pas": 83,
+        "ldr": 92,
+        "sta": 82,
+        "morale": 82
+      },
+      {
+        "name": "Cole Palmer",
+        "pos": "FWD",
+        "atk": 87,
+        "def": 48,
+        "pas": 85,
+        "ldr": 70,
+        "sta": 82,
+        "morale": 78
+      },
+      {
+        "name": "Anthony Gordon",
+        "pos": "FWD",
+        "atk": 82,
+        "def": 58,
+        "pas": 78,
+        "ldr": 64,
+        "sta": 87,
+        "morale": 73
+      },
+      {
+        "name": "Ollie Watkins",
+        "pos": "FWD",
+        "atk": 84,
+        "def": 50,
+        "pas": 74,
+        "ldr": 68,
+        "sta": 86,
+        "morale": 74
+      }
     ]
   },
   {
@@ -88,66 +163,116 @@ const TEAMS = [
     "group": "I",
     "rating": 90,
     "players": [
-      [
-        "Mike Maignan",
-        "GK",
-        86
-      ],
-      [
-        "Theo Hernandez",
-        "DEF",
-        86
-      ],
-      [
-        "William Saliba",
-        "DEF",
-        87
-      ],
-      [
-        "Ibrahima Konate",
-        "DEF",
-        84
-      ],
-      [
-        "Jules Kounde",
-        "DEF",
-        84
-      ],
-      [
-        "Aurelien Tchouameni",
-        "MID",
-        86
-      ],
-      [
-        "Eduardo Camavinga",
-        "MID",
-        85
-      ],
-      [
-        "Antoine Griezmann",
-        "MID",
-        86
-      ],
-      [
-        "Kylian Mbappe",
-        "FWD",
-        94
-      ],
-      [
-        "Ousmane Dembele",
-        "FWD",
-        87
-      ],
-      [
-        "Marcus Thuram",
-        "FWD",
-        83
-      ],
-      [
-        "Kingsley Coman",
-        "FWD",
-        84
-      ]
+      {
+        "name": "Mike Maignan",
+        "pos": "GK",
+        "atk": 18,
+        "def": 86,
+        "pas": 74,
+        "ldr": 78,
+        "sta": 83,
+        "morale": 78
+      },
+      {
+        "name": "Theo Hernandez",
+        "pos": "DEF",
+        "atk": 78,
+        "def": 84,
+        "pas": 82,
+        "ldr": 74,
+        "sta": 88,
+        "morale": 78
+      },
+      {
+        "name": "William Saliba",
+        "pos": "DEF",
+        "atk": 42,
+        "def": 88,
+        "pas": 81,
+        "ldr": 77,
+        "sta": 85,
+        "morale": 80
+      },
+      {
+        "name": "Ibrahima Konate",
+        "pos": "DEF",
+        "atk": 38,
+        "def": 85,
+        "pas": 74,
+        "ldr": 72,
+        "sta": 83,
+        "morale": 74
+      },
+      {
+        "name": "Jules Kounde",
+        "pos": "DEF",
+        "atk": 50,
+        "def": 84,
+        "pas": 78,
+        "ldr": 72,
+        "sta": 84,
+        "morale": 75
+      },
+      {
+        "name": "Aurelien Tchouameni",
+        "pos": "MID",
+        "atk": 70,
+        "def": 86,
+        "pas": 84,
+        "ldr": 78,
+        "sta": 86,
+        "morale": 76
+      },
+      {
+        "name": "Eduardo Camavinga",
+        "pos": "MID",
+        "atk": 74,
+        "def": 80,
+        "pas": 85,
+        "ldr": 70,
+        "sta": 87,
+        "morale": 76
+      },
+      {
+        "name": "Antoine Griezmann",
+        "pos": "MID",
+        "atk": 84,
+        "def": 68,
+        "pas": 88,
+        "ldr": 86,
+        "sta": 82,
+        "morale": 78
+      },
+      {
+        "name": "Kylian Mbappe",
+        "pos": "FWD",
+        "atk": 95,
+        "def": 45,
+        "pas": 84,
+        "ldr": 86,
+        "sta": 90,
+        "morale": 84
+      },
+      {
+        "name": "Ousmane Dembele",
+        "pos": "FWD",
+        "atk": 88,
+        "def": 45,
+        "pas": 83,
+        "ldr": 65,
+        "sta": 82,
+        "morale": 76
+      },
+      {
+        "name": "Marcus Thuram",
+        "pos": "FWD",
+        "atk": 83,
+        "def": 52,
+        "pas": 75,
+        "ldr": 66,
+        "sta": 84,
+        "morale": 74
+      }
     ]
   },
   {
@@ -156,66 +281,116 @@ const TEAMS = [
     "group": "C",
     "rating": 89,
     "players": [
-      [
-        "Alisson",
-        "GK",
-        89
-      ],
-      [
-        "Ederson",
-        "GK",
-        88
-      ],
-      [
-        "Marquinhos",
-        "DEF",
-        86
-      ],
-      [
-        "Gabriel Magalhaes",
-        "DEF",
-        86
-      ],
-      [
-        "Eder Militao",
-        "DEF",
-        85
-      ],
-      [
-        "Bruno Guimaraes",
-        "MID",
-        85
-      ],
-      [
-        "Lucas Paqueta",
-        "MID",
-        83
-      ],
-      [
-        "Rodrygo",
-        "FWD",
-        87
-      ],
-      [
-        "Vinicius Junior",
-        "FWD",
-        92
-      ],
-      [
-        "Raphinha",
-        "FWD",
-        86
-      ],
-      [
-        "Endrick",
-        "FWD",
-        81
-      ],
-      [
-        "Richarlison",
-        "FWD",
-        81
-      ]
+      {
+        "name": "Alisson",
+        "pos": "GK",
+        "atk": 18,
+        "def": 89,
+        "pas": 80,
+        "ldr": 82,
+        "sta": 84,
+        "morale": 80
+      },
+      {
+        "name": "Ederson",
+        "pos": "GK",
+        "atk": 20,
+        "def": 88,
+        "pas": 88,
+        "ldr": 78,
+        "sta": 84,
+        "morale": 78
+      },
+      {
+        "name": "Marquinhos",
+        "pos": "DEF",
+        "atk": 42,
+        "def": 86,
+        "pas": 80,
+        "ldr": 84,
+        "sta": 82,
+        "morale": 77
+      },
+      {
+        "name": "Gabriel Magalhaes",
+        "pos": "DEF",
+        "atk": 45,
+        "def": 86,
+        "pas": 78,
+        "ldr": 78,
+        "sta": 84,
+        "morale": 78
+      },
+      {
+        "name": "Eder Militao",
+        "pos": "DEF",
+        "atk": 52,
+        "def": 85,
+        "pas": 77,
+        "ldr": 74,
+        "sta": 83,
+        "morale": 75
+      },
+      {
+        "name": "Bruno Guimaraes",
+        "pos": "MID",
+        "atk": 76,
+        "def": 78,
+        "pas": 86,
+        "ldr": 80,
+        "sta": 86,
+        "morale": 78
+      },
+      {
+        "name": "Lucas Paqueta",
+        "pos": "MID",
+        "atk": 78,
+        "def": 66,
+        "pas": 84,
+        "ldr": 72,
+        "sta": 82,
+        "morale": 74
+      },
+      {
+        "name": "Rodrygo",
+        "pos": "FWD",
+        "atk": 87,
+        "def": 48,
+        "pas": 82,
+        "ldr": 70,
+        "sta": 84,
+        "morale": 78
+      },
+      {
+        "name": "Vinicius Junior",
+        "pos": "FWD",
+        "atk": 93,
+        "def": 42,
+        "pas": 84,
+        "ldr": 78,
+        "sta": 90,
+        "morale": 84
+      },
+      {
+        "name": "Raphinha",
+        "pos": "FWD",
+        "atk": 86,
+        "def": 55,
+        "pas": 82,
+        "ldr": 70,
+        "sta": 87,
+        "morale": 78
+      },
+      {
+        "name": "Endrick",
+        "pos": "FWD",
+        "atk": 82,
+        "def": 40,
+        "pas": 72,
+        "ldr": 60,
+        "sta": 80,
+        "morale": 76
+      }
     ]
   },
   {
@@ -224,61 +399,96 @@ const TEAMS = [
     "group": "J",
     "rating": 89,
     "players": [
-      [
-        "Emiliano Martinez",
-        "GK",
-        87
-      ],
-      [
-        "Cristian Romero",
-        "DEF",
-        86
-      ],
-      [
-        "Nicolas Otamendi",
-        "DEF",
-        82
-      ],
-      [
-        "Lisandro Martinez",
-        "DEF",
-        84
-      ],
-      [
-        "Rodrigo De Paul",
-        "MID",
-        84
-      ],
-      [
-        "Enzo Fernandez",
-        "MID",
-        84
-      ],
-      [
-        "Alexis Mac Allister",
-        "MID",
-        86
-      ],
-      [
-        "Lionel Messi",
-        "FWD",
-        88
-      ],
-      [
-        "Julian Alvarez",
-        "FWD",
-        86
-      ],
-      [
-        "Lautaro Martinez",
-        "FWD",
-        88
-      ],
-      [
-        "Angel Di Maria",
-        "FWD",
-        83
-      ]
+      {
+        "name": "Emiliano Martinez",
+        "pos": "GK",
+        "atk": 18,
+        "def": 87,
+        "pas": 74,
+        "ldr": 86,
+        "sta": 82,
+        "morale": 80
+      },
+      {
+        "name": "Cristian Romero",
+        "pos": "DEF",
+        "atk": 43,
+        "def": 86,
+        "pas": 76,
+        "ldr": 82,
+        "sta": 84,
+        "morale": 78
+      },
+      {
+        "name": "Lisandro Martinez",
+        "pos": "DEF",
+        "atk": 45,
+        "def": 84,
+        "pas": 81,
+        "ldr": 80,
+        "sta": 80,
+        "morale": 75
+      },
+      {
+        "name": "Rodrigo De Paul",
+        "pos": "MID",
+        "atk": 74,
+        "def": 74,
+        "pas": 84,
+        "ldr": 82,
+        "sta": 88,
+        "morale": 77
+      },
+      {
+        "name": "Enzo Fernandez",
+        "pos": "MID",
+        "atk": 76,
+        "def": 72,
+        "pas": 85,
+        "ldr": 74,
+        "sta": 84,
+        "morale": 75
+      },
+      {
+        "name": "Alexis Mac Allister",
+        "pos": "MID",
+        "atk": 78,
+        "def": 76,
+        "pas": 86,
+        "ldr": 78,
+        "sta": 86,
+        "morale": 78
+      },
+      {
+        "name": "Lionel Messi",
+        "pos": "FWD",
+        "atk": 90,
+        "def": 35,
+        "pas": 92,
+        "ldr": 92,
+        "sta": 74,
+        "morale": 84
+      },
+      {
+        "name": "Julian Alvarez",
+        "pos": "FWD",
+        "atk": 86,
+        "def": 58,
+        "pas": 80,
+        "ldr": 74,
+        "sta": 88,
+        "morale": 78
+      },
+      {
+        "name": "Lautaro Martinez",
+        "pos": "FWD",
+        "atk": 88,
+        "def": 52,
+        "pas": 76,
+        "ldr": 78,
+        "sta": 84,
+        "morale": 78
+      }
     ]
   },
   {
@@ -287,66 +497,106 @@ const TEAMS = [
     "group": "H",
     "rating": 88,
     "players": [
-      [
-        "Unai Simon",
-        "GK",
-        84
-      ],
-      [
-        "Dani Carvajal",
-        "DEF",
-        85
-      ],
-      [
-        "Aymeric Laporte",
-        "DEF",
-        84
-      ],
-      [
-        "Robin Le Normand",
-        "DEF",
-        83
-      ],
-      [
-        "Marc Cucurella",
-        "DEF",
-        82
-      ],
-      [
-        "Rodri",
-        "MID",
-        91
-      ],
-      [
-        "Pedri",
-        "MID",
-        87
-      ],
-      [
-        "Gavi",
-        "MID",
-        86
-      ],
-      [
-        "Nico Williams",
-        "FWD",
-        86
-      ],
-      [
-        "Lamine Yamal",
-        "FWD",
-        89
-      ],
-      [
-        "Alvaro Morata",
-        "FWD",
-        83
-      ],
-      [
-        "Dani Olmo",
-        "MID",
-        85
-      ]
+      {
+        "name": "Unai Simon",
+        "pos": "GK",
+        "atk": 18,
+        "def": 84,
+        "pas": 78,
+        "ldr": 75,
+        "sta": 84,
+        "morale": 75
+      },
+      {
+        "name": "Dani Carvajal",
+        "pos": "DEF",
+        "atk": 66,
+        "def": 85,
+        "pas": 81,
+        "ldr": 84,
+        "sta": 82,
+        "morale": 78
+      },
+      {
+        "name": "Aymeric Laporte",
+        "pos": "DEF",
+        "atk": 42,
+        "def": 84,
+        "pas": 82,
+        "ldr": 78,
+        "sta": 80,
+        "morale": 74
+      },
+      {
+        "name": "Marc Cucurella",
+        "pos": "DEF",
+        "atk": 65,
+        "def": 81,
+        "pas": 80,
+        "ldr": 72,
+        "sta": 88,
+        "morale": 76
+      },
+      {
+        "name": "Rodri",
+        "pos": "MID",
+        "atk": 78,
+        "def": 92,
+        "pas": 91,
+        "ldr": 88,
+        "sta": 88,
+        "morale": 82
+      },
+      {
+        "name": "Pedri",
+        "pos": "MID",
+        "atk": 82,
+        "def": 62,
+        "pas": 90,
+        "ldr": 72,
+        "sta": 80,
+        "morale": 78
+      },
+      {
+        "name": "Gavi",
+        "pos": "MID",
+        "atk": 78,
+        "def": 75,
+        "pas": 85,
+        "ldr": 76,
+        "sta": 88,
+        "morale": 76
+      },
+      {
+        "name": "Nico Williams",
+        "pos": "FWD",
+        "atk": 86,
+        "def": 50,
+        "pas": 80,
+        "ldr": 66,
+        "sta": 88,
+        "morale": 78
+      },
+      {
+        "name": "Lamine Yamal",
+        "pos": "FWD",
+        "atk": 89,
+        "def": 42,
+        "pas": 86,
+        "ldr": 65,
+        "sta": 82,
+        "morale": 82
+      },
+      {
+        "name": "Alvaro Morata",
+        "pos": "FWD",
+        "atk": 83,
+        "def": 50,
+        "pas": 74,
+        "ldr": 78,
+        "sta": 80,
+        "morale": 73
+      }
     ]
   },
   {
@@ -355,61 +605,106 @@ const TEAMS = [
     "group": "K",
     "rating": 87,
     "players": [
-      [
-        "Diogo Costa",
-        "GK",
-        84
-      ],
-      [
-        "Ruben Dias",
-        "DEF",
-        88
-      ],
-      [
-        "Joao Cancelo",
-        "DEF",
-        85
-      ],
-      [
-        "Nuno Mendes",
-        "DEF",
-        84
-      ],
-      [
-        "Bruno Fernandes",
-        "MID",
-        88
-      ],
-      [
-        "Bernardo Silva",
-        "MID",
-        88
-      ],
-      [
-        "Vitinha",
-        "MID",
-        86
-      ],
-      [
-        "Joao Neves",
-        "MID",
-        84
-      ],
-      [
-        "Cristiano Ronaldo",
-        "FWD",
-        85
-      ],
-      [
-        "Rafael Leao",
-        "FWD",
-        86
-      ],
-      [
-        "Goncalo Ramos",
-        "FWD",
-        83
-      ]
+      {
+        "name": "Diogo Costa",
+        "pos": "GK",
+        "atk": 18,
+        "def": 84,
+        "pas": 76,
+        "ldr": 72,
+        "sta": 84,
+        "morale": 76
+      },
+      {
+        "name": "Ruben Dias",
+        "pos": "DEF",
+        "atk": 42,
+        "def": 88,
+        "pas": 80,
+        "ldr": 86,
+        "sta": 84,
+        "morale": 80
+      },
+      {
+        "name": "Joao Cancelo",
+        "pos": "DEF",
+        "atk": 76,
+        "def": 82,
+        "pas": 86,
+        "ldr": 76,
+        "sta": 84,
+        "morale": 76
+      },
+      {
+        "name": "Nuno Mendes",
+        "pos": "DEF",
+        "atk": 72,
+        "def": 82,
+        "pas": 80,
+        "ldr": 66,
+        "sta": 86,
+        "morale": 76
+      },
+      {
+        "name": "Bruno Fernandes",
+        "pos": "MID",
+        "atk": 86,
+        "def": 68,
+        "pas": 89,
+        "ldr": 86,
+        "sta": 88,
+        "morale": 80
+      },
+      {
+        "name": "Bernardo Silva",
+        "pos": "MID",
+        "atk": 84,
+        "def": 70,
+        "pas": 90,
+        "ldr": 80,
+        "sta": 88,
+        "morale": 80
+      },
+      {
+        "name": "Vitinha",
+        "pos": "MID",
+        "atk": 78,
+        "def": 72,
+        "pas": 88,
+        "ldr": 72,
+        "sta": 85,
+        "morale": 78
+      },
+      {
+        "name": "Cristiano Ronaldo",
+        "pos": "FWD",
+        "atk": 86,
+        "def": 35,
+        "pas": 76,
+        "ldr": 92,
+        "sta": 76,
+        "morale": 80
+      },
+      {
+        "name": "Rafael Leao",
+        "pos": "FWD",
+        "atk": 87,
+        "def": 42,
+        "pas": 79,
+        "ldr": 65,
+        "sta": 84,
+        "morale": 76
+      },
+      {
+        "name": "Goncalo Ramos",
+        "pos": "FWD",
+        "atk": 83,
+        "def": 52,
+        "pas": 72,
+        "ldr": 66,
+        "sta": 83,
+        "morale": 74
+      }
     ]
   },
   {
@@ -418,56 +713,76 @@ const TEAMS = [
     "group": "A",
     "rating": 80,
     "players": [
-      [
-        "Guillermo Ochoa",
-        "GK",
-        79
-      ],
-      [
-        "Luis Malagon",
-        "GK",
-        78
-      ],
-      [
-        "Johan Vasquez",
-        "DEF",
-        79
-      ],
-      [
-        "Cesar Montes",
-        "DEF",
-        80
-      ],
-      [
-        "Edson Alvarez",
-        "MID",
-        82
-      ],
-      [
-        "Luis Chavez",
-        "MID",
-        80
-      ],
-      [
-        "Orbelin Pineda",
-        "MID",
-        78
-      ],
-      [
-        "Hirving Lozano",
-        "FWD",
-        81
-      ],
-      [
-        "Santiago Gimenez",
-        "FWD",
-        82
-      ],
-      [
-        "Uriel Antuna",
-        "FWD",
-        77
-      ]
+      {
+        "name": "Mexico Keeper",
+        "pos": "GK",
+        "atk": 18,
+        "def": 80,
+        "pas": 70,
+        "ldr": 72,
+        "sta": 82,
+        "morale": 72
+      },
+      {
+        "name": "Mexico Centre Back",
+        "pos": "DEF",
+        "atk": 40,
+        "def": 80,
+        "pas": 72,
+        "ldr": 73,
+        "sta": 82,
+        "morale": 72
+      },
+      {
+        "name": "Mexico Full Back",
+        "pos": "DEF",
+        "atk": 62,
+        "def": 78,
+        "pas": 75,
+        "ldr": 68,
+        "sta": 84,
+        "morale": 72
+      },
+      {
+        "name": "Mexico Anchor",
+        "pos": "MID",
+        "atk": 65,
+        "def": 80,
+        "pas": 76,
+        "ldr": 74,
+        "sta": 85,
+        "morale": 72
+      },
+      {
+        "name": "Mexico Playmaker",
+        "pos": "MID",
+        "atk": 80,
+        "def": 62,
+        "pas": 83,
+        "ldr": 72,
+        "sta": 82,
+        "morale": 74
+      },
+      {
+        "name": "Mexico Winger",
+        "pos": "FWD",
+        "atk": 82,
+        "def": 45,
+        "pas": 75,
+        "ldr": 66,
+        "sta": 84,
+        "morale": 73
+      },
+      {
+        "name": "Mexico Striker",
+        "pos": "FWD",
+        "atk": 83,
+        "def": 42,
+        "pas": 70,
+        "ldr": 70,
+        "sta": 82,
+        "morale": 74
+      }
     ]
   },
   {
@@ -476,61 +791,76 @@ const TEAMS = [
     "group": "B",
     "rating": 81,
     "players": [
-      [
-        "Matt Turner",
-        "GK",
-        78
-      ],
-      [
-        "Antonee Robinson",
-        "DEF",
-        82
-      ],
-      [
-        "Tim Ream",
-        "DEF",
-        78
-      ],
-      [
-        "Chris Richards",
-        "DEF",
-        79
-      ],
-      [
-        "Weston McKennie",
-        "MID",
-        81
-      ],
-      [
-        "Yunus Musah",
-        "MID",
-        80
-      ],
-      [
-        "Tyler Adams",
-        "MID",
-        80
-      ],
-      [
-        "Christian Pulisic",
-        "FWD",
-        84
-      ],
-      [
-        "Tim Weah",
-        "FWD",
-        79
-      ],
-      [
-        "Folarin Balogun",
-        "FWD",
-        80
-      ],
-      [
-        "Gio Reyna",
-        "MID",
-        81
-      ]
+      {
+        "name": "USA Keeper",
+        "pos": "GK",
+        "atk": 18,
+        "def": 81,
+        "pas": 70,
+        "ldr": 72,
+        "sta": 82,
+        "morale": 72
+      },
+      {
+        "name": "USA Centre Back",
+        "pos": "DEF",
+        "atk": 40,
+        "def": 81,
+        "pas": 72,
+        "ldr": 73,
+        "sta": 82,
+        "morale": 72
+      },
+      {
+        "name": "USA Full Back",
+        "pos": "DEF",
+        "atk": 62,
+        "def": 79,
+        "pas": 75,
+        "ldr": 68,
+        "sta": 84,
+        "morale": 72
+      },
+      {
+        "name": "USA Anchor",
+        "pos": "MID",
+        "atk": 65,
+        "def": 81,
+        "pas": 76,
+        "ldr": 74,
+        "sta": 85,
+        "morale": 72
+      },
+      {
+        "name": "USA Playmaker",
+        "pos": "MID",
+        "atk": 81,
+        "def": 62,
+        "pas": 84,
+        "ldr": 72,
+        "sta": 82,
+        "morale": 74
+      },
+      {
+        "name": "USA Winger",
+        "pos": "FWD",
+        "atk": 83,
+        "def": 45,
+        "pas": 75,
+        "ldr": 66,
+        "sta": 84,
+        "morale": 73
+      },
+      {
+        "name": "USA Striker",
+        "pos": "FWD",
+        "atk": 84,
+        "def": 42,
+        "pas": 70,
+        "ldr": 70,
+        "sta": 82,
+        "morale": 74
+      }
     ]
   },
   {
@@ -539,46 +869,76 @@ const TEAMS = [
     "group": "B",
     "rating": 79,
     "players": [
-      [
-        "Milan Borjan",
-        "GK",
-        76
-      ],
-      [
-        "Alphonso Davies",
-        "DEF",
-        86
-      ],
-      [
-        "Alistair Johnston",
-        "DEF",
-        78
-      ],
-      [
-        "Stephen Eustaquio",
-        "MID",
-        80
-      ],
-      [
-        "Ismael Kone",
-        "MID",
-        78
-      ],
-      [
-        "Jonathan David",
-        "FWD",
-        84
-      ],
-      [
-        "Cyle Larin",
-        "FWD",
-        78
-      ],
-      [
-        "Tajon Buchanan",
-        "FWD",
-        79
-      ]
+      {
+        "name": "Canada Keeper",
+        "pos": "GK",
+        "atk": 18,
+        "def": 79,
+        "pas": 70,
+        "ldr": 72,
+        "sta": 82,
+        "morale": 72
+      },
+      {
+        "name": "Canada Centre Back",
+        "pos": "DEF",
+        "atk": 40,
+        "def": 79,
+        "pas": 72,
+        "ldr": 73,
+        "sta": 82,
+        "morale": 72
+      },
+      {
+        "name": "Canada Full Back",
+        "pos": "DEF",
+        "atk": 62,
+        "def": 77,
+        "pas": 75,
+        "ldr": 68,
+        "sta": 84,
+        "morale": 72
+      },
+      {
+        "name": "Canada Anchor",
+        "pos": "MID",
+        "atk": 65,
+        "def": 79,
+        "pas": 76,
+        "ldr": 74,
+        "sta": 85,
+        "morale": 72
+      },
+      {
+        "name": "Canada Playmaker",
+        "pos": "MID",
+        "atk": 79,
+        "def": 62,
+        "pas": 82,
+        "ldr": 72,
+        "sta": 82,
+        "morale": 74
+      },
+      {
+        "name": "Canada Winger",
+        "pos": "FWD",
+        "atk": 81,
+        "def": 45,
+        "pas": 75,
+        "ldr": 66,
+        "sta": 84,
+        "morale": 73
+      },
+      {
+        "name": "Canada Striker",
+        "pos": "FWD",
+        "atk": 82,
+        "def": 42,
+        "pas": 70,
+        "ldr": 70,
+        "sta": 82,
+        "morale": 74
+      }
     ]
   },
   {
@@ -587,167 +947,232 @@ const TEAMS = [
     "group": "E",
     "rating": 87,
     "players": [
-      [
-        "Manuel Neuer",
-        "GK",
-        86
-      ],
-      [
-        "Antonio Rudiger",
-        "DEF",
-        87
-      ],
-      [
-        "Jonathan Tah",
-        "DEF",
-        84
-      ],
-      [
-        "Joshua Kimmich",
-        "MID",
-        87
-      ],
-      [
-        "Toni Kroos",
-        "MID",
-        85
-      ],
-      [
-        "Jamal Musiala",
-        "MID",
-        90
-      ],
-      [
-        "Florian Wirtz",
-        "MID",
-        89
-      ],
-      [
-        "Kai Havertz",
-        "FWD",
-        84
-      ],
-      [
-        "Leroy Sane",
-        "FWD",
-        85
-      ],
-      [
-        "Niclas Fullkrug",
-        "FWD",
-        82
-      ]
+      {
+        "name": "Germany Keeper",
+        "pos": "GK",
+        "atk": 18,
+        "def": 87,
+        "pas": 70,
+        "ldr": 72,
+        "sta": 82,
+        "morale": 72
+      },
+      {
+        "name": "Germany Centre Back",
+        "pos": "DEF",
+        "atk": 40,
+        "def": 87,
+        "pas": 72,
+        "ldr": 73,
+        "sta": 82,
+        "morale": 72
+      },
+      {
+        "name": "Germany Full Back",
+        "pos": "DEF",
+        "atk": 62,
+        "def": 85,
+        "pas": 75,
+        "ldr": 68,
+        "sta": 84,
+        "morale": 72
+      },
+      {
+        "name": "Germany Anchor",
+        "pos": "MID",
+        "atk": 65,
+        "def": 87,
+        "pas": 76,
+        "ldr": 74,
+        "sta": 85,
+        "morale": 72
+      },
+      {
+        "name": "Germany Playmaker",
+        "pos": "MID",
+        "atk": 87,
+        "def": 62,
+        "pas": 90,
+        "ldr": 72,
+        "sta": 82,
+        "morale": 74
+      },
+      {
+        "name": "Germany Winger",
+        "pos": "FWD",
+        "atk": 89,
+        "def": 45,
+        "pas": 75,
+        "ldr": 66,
+        "sta": 84,
+        "morale": 73
+      },
+      {
+        "name": "Germany Striker",
+        "pos": "FWD",
+        "atk": 90,
+        "def": 42,
+        "pas": 70,
+        "ldr": 70,
+        "sta": 82,
+        "morale": 74
+      }
     ]
   },
   {
-    "id": "ned",
+    "id": "net",
     "name": "Netherlands",
     "group": "F",
     "rating": 86,
     "players": [
-      [
-        "Bart Verbruggen",
-        "GK",
-        80
-      ],
-      [
-        "Virgil van Dijk",
-        "DEF",
-        88
-      ],
-      [
-        "Nathan Ake",
-        "DEF",
-        84
-      ],
-      [
-        "Denzel Dumfries",
-        "DEF",
-        82
-      ],
-      [
-        "Frenkie de Jong",
-        "MID",
-        87
-      ],
-      [
-        "Xavi Simons",
-        "MID",
-        84
-      ],
-      [
-        "Tijjani Reijnders",
-        "MID",
-        83
-      ],
-      [
-        "Cody Gakpo",
-        "FWD",
-        84
-      ],
-      [
-        "Memphis Depay",
-        "FWD",
-        82
-      ],
-      [
-        "Donyell Malen",
-        "FWD",
-        81
-      ]
+      {
+        "name": "Netherlands Keeper",
+        "pos": "GK",
+        "atk": 18,
+        "def": 86,
+        "pas": 70,
+        "ldr": 72,
+        "sta": 82,
+        "morale": 72
+      },
+      {
+        "name": "Netherlands Centre Back",
+        "pos": "DEF",
+        "atk": 40,
+        "def": 86,
+        "pas": 72,
+        "ldr": 73,
+        "sta": 82,
+        "morale": 72
+      },
+      {
+        "name": "Netherlands Full Back",
+        "pos": "DEF",
+        "atk": 62,
+        "def": 84,
+        "pas": 75,
+        "ldr": 68,
+        "sta": 84,
+        "morale": 72
+      },
+      {
+        "name": "Netherlands Anchor",
+        "pos": "MID",
+        "atk": 65,
+        "def": 86,
+        "pas": 76,
+        "ldr": 74,
+        "sta": 85,
+        "morale": 72
+      },
+      {
+        "name": "Netherlands Playmaker",
+        "pos": "MID",
+        "atk": 86,
+        "def": 62,
+        "pas": 89,
+        "ldr": 72,
+        "sta": 82,
+        "morale": 74
+      },
+      {
+        "name": "Netherlands Winger",
+        "pos": "FWD",
+        "atk": 88,
+        "def": 45,
+        "pas": 75,
+        "ldr": 66,
+        "sta": 84,
+        "morale": 73
+      },
+      {
+        "name": "Netherlands Striker",
+        "pos": "FWD",
+        "atk": 89,
+        "def": 42,
+        "pas": 70,
+        "ldr": 70,
+        "sta": 82,
+        "morale": 74
+      }
     ]
   },
   {
-    "id": "jpn",
+    "id": "jap",
     "name": "Japan",
     "group": "L",
     "rating": 82,
     "players": [
-      [
-        "Zion Suzuki",
-        "GK",
-        77
-      ],
-      [
-        "Takehiro Tomiyasu",
-        "DEF",
-        83
-      ],
-      [
-        "Ko Itakura",
-        "DEF",
-        80
-      ],
-      [
-        "Wataru Endo",
-        "MID",
-        82
-      ],
-      [
-        "Kaoru Mitoma",
-        "FWD",
-        84
-      ],
-      [
-        "Takefusa Kubo",
-        "FWD",
-        84
-      ],
-      [
-        "Daichi Kamada",
-        "MID",
-        81
-      ],
-      [
-        "Takumi Minamino",
-        "FWD",
-        80
-      ],
-      [
-        "Ritsu Doan",
-        "FWD",
-        80
-      ]
+      {
+        "name": "Japan Keeper",
+        "pos": "GK",
+        "atk": 18,
+        "def": 82,
+        "pas": 70,
+        "ldr": 72,
+        "sta": 82,
+        "morale": 72
+      },
+      {
+        "name": "Japan Centre Back",
+        "pos": "DEF",
+        "atk": 40,
+        "def": 82,
+        "pas": 72,
+        "ldr": 73,
+        "sta": 82,
+        "morale": 72
+      },
+      {
+        "name": "Japan Full Back",
+        "pos": "DEF",
+        "atk": 62,
+        "def": 80,
+        "pas": 75,
+        "ldr": 68,
+        "sta": 84,
+        "morale": 72
+      },
+      {
+        "name": "Japan Anchor",
+        "pos": "MID",
+        "atk": 65,
+        "def": 82,
+        "pas": 76,
+        "ldr": 74,
+        "sta": 85,
+        "morale": 72
+      },
+      {
+        "name": "Japan Playmaker",
+        "pos": "MID",
+        "atk": 82,
+        "def": 62,
+        "pas": 85,
+        "ldr": 72,
+        "sta": 82,
+        "morale": 74
+      },
+      {
+        "name": "Japan Winger",
+        "pos": "FWD",
+        "atk": 84,
+        "def": 45,
+        "pas": 75,
+        "ldr": 66,
+        "sta": 84,
+        "morale": 73
+      },
+      {
+        "name": "Japan Striker",
+        "pos": "FWD",
+        "atk": 85,
+        "def": 42,
+        "pas": 70,
+        "ldr": 70,
+        "sta": 82,
+        "morale": 74
+      }
     ]
   }
 ];

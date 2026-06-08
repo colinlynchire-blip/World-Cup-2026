@@ -1,10 +1,22 @@
-# World Cup Glory
+# World Cup Glory V2
 
 A retro Championship Manager-style World Cup squad builder and tournament simulator.
 
-## Upload to GitHub Pages
+## V2 features
 
-Upload these files to the root of a GitHub repository:
+- Starting XI selection
+- Formation and style choices
+- Captain bonus
+- Save / continue tournament
+- Richer live text commentary
+- Player ratings
+- Morale
+- Injuries
+- Editable squad database
+
+## How to update your live GitHub Pages site
+
+Upload these files over the existing files in your repository:
 
 - `index.html`
 - `style.css`
@@ -12,32 +24,23 @@ Upload these files to the root of a GitHub repository:
 - `data.js`
 - `README.md`
 
-Then enable **Settings → Pages → Deploy from branch → main → / root**.
+Commit the changes. GitHub Pages will update automatically.
 
 ## Editing squads
 
 Open `data.js`.
 
-Each team has:
-
-- `name`
-- `group`
-- `rating`
-- `players`
-
 Player format:
 
 ```js
-["Player Name", "Position", rating]
+{
+  name: "Harry Kane",
+  pos: "FWD",
+  atk: 92,
+  def: 48,
+  pas: 83,
+  ldr: 92,
+  sta: 82,
+  morale: 82
+}
 ```
-
-Positions are:
-
-- GK
-- DEF
-- MID
-- FWD
-
-## Prototype notes
-
-This is a kick-off prototype with editable starter data. Real confirmed final squads can be added by replacing the player arrays in `data.js`.
